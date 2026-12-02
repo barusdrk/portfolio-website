@@ -3,7 +3,9 @@ export type ProjectCategory =
   | "Document AI"
   | "Productivity"
   | "Career"
-  | "RAG";
+  | "RAG"
+  | "Full Stack"
+  | "Collaborative";
 
 export interface Project {
   id: string;
