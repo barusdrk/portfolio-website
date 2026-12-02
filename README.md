@@ -1,231 +1,63 @@
-# Portfolio Website
+# Developer Portfolio
 
-A modern personal portfolio website built with **React, TypeScript, and Vite**. It showcases full-stack development skills and a collection of AI SaaS projects focused on practical productivity and business use cases.
+Personal portfolio of a **Junior Full-Stack Developer** focused on building practical web applications, backend services, and AI-powered workflows.
 
-## Live Demo
+**Live portfolio:** https://barusdrk-portfolio-website.vercel.app
 
-**Portfolio:** [barusdrk-portfolio-website.vercel.app](https://barusdrk-portfolio-website.vercel.app)
-
-## About
-
-This portfolio presents my work as a full-stack developer, with a focus on building modern web applications and AI-powered SaaS products.
-
-The website provides an overview of my:
-
-* Development skills
-* Technologies and tools
-* AI SaaS projects
-* Full-stack development experience
-* GitHub projects
-* Live applications
-* Contact information
-
-The portfolio is designed to provide a clear overview of both the technologies I use and the applications I build.
-
-## Featured Projects
-
-### AI Text Summarizer
-
-An AI-powered application that transforms long text into concise summaries and actionable information.
-
-**Repository:** [AI Text Summarizer on GitHub](https://github.com/barusdrk/ai-text-summarizer)
+## Featured Work
 
 ### AI Email Reply Assistant
+A full-stack B2B customer-support automation platform with Gmail and Outlook integration, AI-generated replies, knowledge-base context, confidence scoring, policy checks, approval workflows, escalation, and safeguards for automated sending.
 
-An AI-powered email assistant that generates professional customer email replies using configurable tones and response lengths.
+- [Live application](https://ai-email-reply-assistant-client.vercel.app/login)
+- [Source code](https://github.com/barusdrk/ai-email-reply-assistant)
 
-**Repository:** [AI Email Reply Assistant on GitHub](https://github.com/barusdrk/ai-email-reply-assistant)
+### Project Management App
+A full-stack project and task management application with JWT authentication, user-scoped data, CRUD operations, task status and due-date management, search, filtering, pagination, and dashboard statistics.
 
-### AI Meeting Notes Generator
-
-An AI-powered meeting productivity application for processing meetings, generating summaries, extracting decisions, and managing action items.
-
-**Repository:** [AI Meeting Notes Generator on GitHub](https://github.com/barusdrk/ai-meeting-notes-generator)
+- [Live application](https://project-management-app-teal-seven.vercel.app/login)
+- [Source code](https://github.com/barusdrk/project-management-app)
 
 ### AI Resume Analyzer
+A full-stack application that analyzes PDF, DOCX, and TXT resumes against target roles, identifies skill and keyword gaps, and generates tailored career documents.
 
-An AI-powered resume analysis application that evaluates resumes against job descriptions and provides ATS-oriented feedback.
+- [Live application](https://ai-resume-analyzer-nine-gray.vercel.app)
+- [Source code](https://github.com/barusdrk/ai-resume-analyzer)
 
-**Repository:** [AI Resume Analyzer on GitHub](https://github.com/barusdrk/ai-resume-analyzer)
+### Questle — Collaborative Project
+A Wordle-inspired browser game built with Chingu Voyage 61 Tier 2 Team 21. My contributions included keyboard interaction, guess handling, validation, answer selection, and repeated-letter evaluation.
 
-### AI Document Q&A
+- [Live application](https://questle.netlify.app)
+- [Team repository](https://github.com/chingu-voyages/V61-tier2-team-21)
+- [Repeated-letter evaluation fix](https://github.com/chingu-voyages/V61-tier2-team-21/commit/8b5e0f3b03eeeae5afacc306291bbd8395e1b44d)
 
-An AI document application focused on asking questions about uploaded documents and retrieving relevant information.
+### Additional Projects
+- [AI Text Summarizer](https://github.com/barusdrk/ai-text-summarizer)
+- [AI Meeting Notes Generator](https://github.com/barusdrk/ai-meeting-notes-generator)
 
-## Features
+## Technical Skills
 
-* Responsive portfolio layout
-* Hero section introducing the developer
-* About section
-* Technical skills overview
-* Project filtering
-* Project detail modal
-* GitHub project links
-* Live demo links
-* Contact section
-* Responsive mobile navigation
-* Light and dark themes
-* Persistent theme preference
-* Accessible interactive controls
-* Modern responsive UI
+| Area | Technologies |
+|---|---|
+| Frontend | React, TypeScript, JavaScript, Vite, HTML, CSS, Tailwind CSS |
+| Backend | Node.js, Express, Java, Spring Boot, REST APIs |
+| Databases | MongoDB, Mongoose, SQL |
+| AI | OpenAI API, Groq, Spring AI, prompt engineering, structured outputs, embeddings, document processing |
+| Authentication | JWT, Keycloak |
+| Tools & Deployment | Git, GitHub, Docker, Vercel, Render |
 
-## Tech Stack
+## Experience and Education
 
-### Frontend
+- **IT Consultant Intern — ALTEN Italia:** exposure to web application development, Next.js, Spring Boot, Spring AI, local LLM integration, JWT, and Keycloak.
+- **Cloud Developer — ITS Academy Lazio Digital:** Diploma Tecnico Superiore, EQF Level 5; studies included web development, Java, Spring Boot, microservices, Docker, SQL, MongoDB, cloud services, and project management.
+- **Chingu Voyage 61 — Tier 2 Team 21:** collaborative development experience and Voyage Completion Certificate.
 
-* React
-* TypeScript
-* Vite
-* HTML5
-* CSS3
+## Contact
 
-### UI
+- [GitHub](https://github.com/barusdrk)
+- [LinkedIn](https://www.linkedin.com/in/derek-barus-5896b3233/)
+- [Email](mailto:barusdrk@gmail.com)
 
-* Lucide React
-* Responsive CSS
-* CSS custom properties
-* Light/dark theme system
+---
 
-### Development
-
-* ESLint
-* TypeScript
-* Vite development server
-* Git and GitHub
-
-## Project Structure
-
-```text
-portfolio-website/
-├── public/
-├── src/
-│   ├── components/
-│   │   ├── About.tsx
-│   │   ├── Contact.tsx
-│   │   ├── Hero.tsx
-│   │   ├── Header.tsx
-│   │   ├── ProjectCard.tsx
-│   │   └── ProjectModal.tsx
-│   ├── data/
-│   ├── types/
-│   ├── App.tsx
-│   ├── index.css
-│   └── main.tsx
-├── .gitignore
-├── eslint.config.js
-├── index.html
-├── package.json
-├── tsconfig.app.json
-├── tsconfig.json
-├── tsconfig.node.json
-└── vite.config.ts
-```
-
-## Getting Started
-
-### Prerequisites
-
-Make sure you have installed:
-
-* Node.js
-* npm
-* Git
-
-### Clone the Repository
-
-```bash
-git clone https://github.com/barusdrk/portfolio-website.git
-cd portfolio-website
-```
-
-### Install Dependencies
-
-```bash
-npm install
-```
-
-### Start the Development Server
-
-```bash
-npm run dev
-```
-
-Vite will start the development server and provide a local URL.
-
-### Build for Production
-
-```bash
-npm run build
-```
-
-### Preview the Production Build
-
-```bash
-npm run preview
-```
-
-### Run Linting
-
-```bash
-npm run lint
-```
-
-## Deployment
-
-The project is a client-side Vite application and can be deployed as a static site.
-
-### Vercel
-
-Recommended production deployment:
-
-```text
-Framework: Vite
-Build command: npm run build
-Output directory: dist
-```
-
-### Render
-
-The project can also be deployed as a Render Static Site:
-
-```text
-Build command: npm install && npm run build
-Publish directory: dist
-```
-
-Both platforms can be connected directly to the GitHub repository for automatic deployments.
-
-## Design
-
-The portfolio uses a visual style with:
-
-* Soft light-mode backgrounds
-* Dark-mode support
-* Responsive project cards
-* Clear typography
-* Subtle borders and shadows
-* Responsive layouts for desktop, tablet, and mobile
-
-## Project Categories
-
-Projects are organized around practical development and AI SaaS categories, including:
-
-* AI
-* Productivity
-* Document AI
-* Full Stack
-* Developer Tools
-
-These categories describe the primary purpose or technical scope of each project and can be expanded as the portfolio grows.
-
-## License
-
-This project is licensed under the **GNU General Public License v3.0**. ([GitHub][1])
-
-See the `LICENSE` file for details.
-
-## Author
-
-**Derek Barus**
-
-GitHub: [@barusdrk](https://github.com/barusdrk)
+This repository contains the source code for the portfolio website. Project descriptions distinguish independent applications from collaborative work; please refer to each repository for implementation details.
