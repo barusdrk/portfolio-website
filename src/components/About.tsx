@@ -6,37 +6,46 @@ function About() {
       <div className="container">
         <SectionTitle
           eyebrow="ABOUT ME"
-          title="From simple AI tools to full AI SaaS workflows."
+          title="A full-stack developer who builds practical software."
+          description="I enjoy taking an idea from requirements through implementation, testing, and deployment."
         />
 
         <div className="about-grid">
           <div>
             <p>
-              I am a developer focused on building practical AI-powered
-              applications. My projects combine modern frontend
-              development, backend APIs, databases, authentication, and
-              AI capabilities.
+              I am a junior full-stack developer based in Italy, focused
+              on building modern web applications with React,
+              TypeScript, Node.js, Express, and MongoDB. My work includes
+              frontend interfaces, REST APIs, authentication, database
+              design, and integrations with external services.
             </p>
 
             <p>
-              I am particularly interested in applications that turn AI
-              into useful products, including text processing,
-              productivity tools, document intelligence, and workflow
-              automation.
+              I also build AI-enabled applications, including customer
+              support automation and document-processing tools. I am
+              interested in software engineering roles where I can
+              contribute across the stack, learn from experienced
+              developers, and deliver reliable features.
+            </p>
+
+            <p>
+              My background includes a Cloud Developer programme at ITS
+              Academy Lazio Digital and an IT Consultant internship at
+              ALTEN Italia, where I gained exposure to web development,
+              Java, Spring Boot, and AI application technologies.
             </p>
           </div>
 
           <div className="about-highlight">
-            <span>My focus</span>
-
+            <span>What I bring</span>
             <strong>
-              Full-stack applications with practical AI features.
+              Frontend, backend, database, and AI integration skills.
             </strong>
-
             <p>
-              React + TypeScript on the frontend. Node.js + Express on
-              the backend. MongoDB for data. AI APIs for intelligent
-              features.
+              React + TypeScript for user interfaces. Node.js + Express
+              and Java + Spring Boot for backend development. MongoDB
+              and SQL for data. Testing, Git, and cloud deployment for
+              delivery.
             </p>
           </div>
         </div>
