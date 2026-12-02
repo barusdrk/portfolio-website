@@ -2,16 +2,193 @@ import type { Project } from "../types/project";
 
 export const projects: Project[] = [
   {
+    id: "ai-email-reply-assistant",
+    title: "AI Email Reply Assistant",
+    shortDescription:
+      "Automate customer email workflows with context-aware AI drafts and human review.",
+    description:
+      "A full-stack B2B customer-support automation platform that connects email providers, generates context-aware replies, and routes messages through confidence, policy, approval, and escalation workflows.",
+    problem:
+      "Customer-support teams spend significant time answering repetitive messages, while sensitive requests require careful review and consistent policy enforcement.",
+    solution:
+      "The platform combines email history, customer context, a knowledge base, AI-generated drafts, confidence scoring, policy checks, and human-in-the-loop workflows to determine the appropriate next action.",
+    technologies: [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "OpenAI",
+      "Groq",
+      "Gmail API",
+      "Microsoft Outlook",
+    ],
+    features: [
+      "Gmail and Outlook integration",
+      "Inbox synchronization and email-thread context",
+      "AI-generated customer replies",
+      "Knowledge-base context",
+      "Confidence scoring and policy checks",
+      "Human approval and escalation workflows",
+      "Automatic actions with safeguards",
+      "Draft management and audit logging",
+      "Duplicate-prevention and send-protection safeguards",
+      "Automated backend tests",
+    ],
+    categories: ["AI", "Productivity", "Full Stack"],
+    githubUrl: "https://github.com/barusdrk/ai-email-reply-assistant",
+    liveUrl: "https://ai-email-reply-assistant-client.vercel.app/login",
+    architecture: [
+      "React + TypeScript Client",
+      "Express REST API",
+      "Email Provider Integrations",
+      "AI Reply and Context Services",
+      "Policy and Confidence Evaluation",
+      "Approval / Escalation Workflow",
+      "MongoDB Persistence",
+    ],
+  },
+  {
+    id: "project-management-app",
+    title: "Project Management App",
+    shortDescription:
+      "Manage projects and tasks with authentication, status tracking, search, and dashboards.",
+    description:
+      "A full-stack project and task management application with authenticated user accounts, project-specific tasks, dashboard statistics, and a responsive interface.",
+    problem:
+      "Small teams and individuals need a straightforward way to organize projects, track task progress, and keep work scoped to the correct account.",
+    solution:
+      "The application provides authenticated project and task management, status updates, due dates, search, filtering, pagination, and user-scoped data access.",
+    technologies: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Mongoose",
+      "JWT",
+    ],
+    features: [
+      "User registration and authentication",
+      "JWT-protected routes and API endpoints",
+      "Project creation and management",
+      "Task creation, editing, and deletion",
+      "To Do, In Progress, and Completed statuses",
+      "Task due-date validation",
+      "Search, filtering, and pagination",
+      "Project and task dashboard statistics",
+      "User-scoped data access",
+      "Responsive interface and dark mode",
+    ],
+    categories: ["Full Stack", "Productivity"],
+    githubUrl: "https://github.com/barusdrk/project-management-app",
+    liveUrl: "https://project-management-app-teal-seven.vercel.app/login",
+    architecture: [
+      "React + TypeScript Client",
+      "Express REST API",
+      "JWT Authentication",
+      "Project and Task Services",
+      "MongoDB + Mongoose",
+      "Vercel / Render Deployment",
+    ],
+  },
+  {
+    id: "ai-resume-analyzer",
+    title: "AI Resume Analyzer",
+    shortDescription:
+      "Compare resumes with job requirements and generate targeted career documents.",
+    description:
+      "A full-stack application that analyzes uploaded resumes against target roles or job descriptions, identifies skill and keyword gaps, and generates tailored career content.",
+    problem:
+      "Job seekers may struggle to identify how well their experience matches a role and which parts of their resume need improvement.",
+    solution:
+      "The application extracts resume content from common document formats, evaluates it against job requirements, and produces structured feedback and supporting career documents.",
+    technologies: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "OpenAI API",
+    ],
+    features: [
+      "PDF, DOCX, and TXT resume uploads",
+      "Resume and job-description comparison",
+      "Resume match and ATS-oriented scores",
+      "Missing skills and keyword detection",
+      "Personalized improvement suggestions",
+      "AI-assisted resume rewriting",
+      "Tailored cover-letter generation",
+      "Interview-question generation",
+      "JWT authentication",
+    ],
+    categories: ["AI", "Career", "Full Stack"],
+    githubUrl: "https://github.com/barusdrk/ai-resume-analyzer",
+    liveUrl: "https://ai-resume-analyzer-nine-gray.vercel.app",
+    architecture: [
+      "React + TypeScript Client",
+      "Express REST API",
+      "Resume File Processing",
+      "Analysis and AI Services",
+      "MongoDB Persistence",
+    ],
+  },
+  {
+    id: "questle",
+    title: "Questle — Word Guessing Game",
+    shortDescription:
+      "A collaborative Wordle-inspired game built during Chingu Voyage 61.",
+    description:
+      "A browser-based word guessing game developed collaboratively by Chingu Voyage 61 Tier 2 Team 21. My contributions focused on keyboard interaction, guess handling, validation, answer selection, and letter evaluation.",
+    problem:
+      "The game needed reliable input handling and accurate feedback for guesses, including cases where the answer or guess contains repeated letters.",
+    solution:
+      "I contributed to the keyboard and game logic, including a repeated-letter evaluation fix that accounts for exact matches before checking remaining letter occurrences.",
+    technologies: [
+      "React",
+      "TypeScript",
+      "JavaScript",
+      "Git",
+      "GitHub",
+      "Collaborative Development",
+    ],
+    features: [
+      "Word guessing gameplay",
+      "Keyboard interaction",
+      "Physical keyboard input",
+      "Guess validation",
+      "Random answer selection",
+      "Letter-by-letter guess evaluation",
+      "Correct handling of repeated letters",
+      "Collaborative GitHub pull-request workflow",
+    ],
+    categories: ["Full Stack", "Collaborative"],
+    githubUrl: "https://github.com/chingu-voyages/V61-tier2-team-21",
+    liveUrl: "https://questle.netlify.app",
+    architecture: [
+      "React User Interface",
+      "Keyboard Input",
+      "Guess Validation",
+      "Answer Selection",
+      "Letter Evaluation",
+      "Game Board Feedback",
+    ],
+  },
+  {
     id: "ai-text-summarizer",
     title: "AI Text Summarizer",
     shortDescription:
-      "Transform long text into concise summaries and useful information.",
+      "Turn long text and documents into concise summaries and useful takeaways.",
     description:
-      "An AI-powered application that helps users summarize long articles and documents into clear, useful results.",
+      "An AI-powered application for processing text and documents, generating summaries, extracting keywords, and identifying action items.",
     problem:
-      "Long documents can take significant time to read and extract important information from.",
+      "Reviewing lengthy documents manually can make it difficult to identify the most important information quickly.",
     solution:
-      "The application uses AI to generate concise summaries, extract important keywords, and identify useful action items.",
+      "The application processes submitted text and supported documents and uses AI to return concise summaries and structured takeaways.",
     technologies: [
       "React",
       "TypeScript",
@@ -23,61 +200,20 @@ export const projects: Project[] = [
     features: [
       "AI text summarization",
       "Multiple summary lengths",
-      "Action items",
+      "Action-item extraction",
       "Keyword extraction",
-      "Reading time",
+      "Reading-time information",
       "PDF, DOCX, and TXT support",
       "Authentication",
       "Saved history",
     ],
-    categories: ["AI", "Document AI", "Productivity"],
+    categories: ["AI", "Document AI", "Productivity", "Full Stack"],
     githubUrl: "https://github.com/barusdrk/ai-text-summarizer",
-    liveUrl: "https://ai-text-summarizer-val8.onrender.com",
     architecture: [
       "React Client",
       "Express API",
-      "AI Service",
-      "MongoDB",
-    ],
-  },
-  {
-    id: "ai-email-reply-assistant",
-    title: "AI Email Reply Assistant",
-    shortDescription:
-      "Generate professional AI-powered replies and manage email workflows.",
-    description:
-      "A full-stack AI email assistant designed to help users generate replies and manage email-based workflows.",
-    problem:
-      "Writing consistent and professional replies repeatedly can take time, especially when handling customer communication.",
-    solution:
-      "The application generates context-aware replies and supports different tones, reply lengths, and email workflow features.",
-    technologies: [
-      "React",
-      "TypeScript",
-      "Node.js",
-      "Express",
-      "MongoDB",
-      "OpenAI API",
-    ],
-    features: [
-      "AI-generated replies",
-      "Multiple reply tones",
-      "Reply length selection",
-      "Email signature customization",
-      "Gmail integration",
-      "Outlook integration",
-      "Draft generation",
-      "Approval workflows",
-      "Inbox synchronization",
-    ],
-    categories: ["AI", "Productivity"],
-    githubUrl:
-      "https://github.com/barusdrk/ai-email-reply-assistant",
-    architecture: [
-      "React Client",
-      "Express API",
-      "AI Reply Service",
-      "Email Providers",
+      "Document Processing",
+      "AI Summarization Service",
       "MongoDB",
     ],
   },
@@ -85,13 +221,13 @@ export const projects: Project[] = [
     id: "ai-meeting-notes-generator",
     title: "AI Meeting Notes Generator",
     shortDescription:
-      "Convert meeting transcripts into structured and actionable notes.",
+      "Convert meeting transcripts into structured summaries, decisions, and action items.",
     description:
-      "An AI application that processes meeting transcripts and converts them into organized summaries, decisions, action items, and assigned tasks.",
+      "An AI productivity application designed to transform meeting transcripts into organized notes, decisions, assigned tasks, and follow-up actions.",
     problem:
-      "Meeting participants often spend significant time manually reviewing transcripts and identifying important outcomes.",
+      "Manually reviewing meeting transcripts and identifying decisions and follow-up work can be time-consuming.",
     solution:
-      "AI processes the transcript and returns structured meeting information that is easier to review and act on.",
+      "The application processes transcript content and generates structured meeting information that is easier to review and act on.",
     technologies: [
       "React",
       "TypeScript",
@@ -103,103 +239,20 @@ export const projects: Project[] = [
     features: [
       "Meeting summaries",
       "Decision extraction",
-      "Action items",
+      "Action-item extraction",
       "Assigned tasks",
       "Structured AI output",
-      "Long transcript processing",
+      "Long-transcript processing",
       "TXT, DOCX, and PDF support",
     ],
-    categories: ["AI", "Document AI", "Productivity"],
-    githubUrl:
-      "https://github.com/barusdrk/ai-meeting-notes-generator",
+    categories: ["AI", "Document AI", "Productivity", "Full Stack"],
+    githubUrl: "https://github.com/barusdrk/ai-meeting-notes-generator",
     architecture: [
       "Transcript Input",
       "Text Extraction",
       "AI Processing",
       "Structured Output",
-      "MongoDB",
-    ],
-  },
-  {
-    id: "ai-resume-analyzer",
-    title: "AI Resume Analyzer",
-    shortDescription:
-      "Analyze resumes against job requirements and provide actionable feedback.",
-    description:
-      "An AI-powered application that helps job seekers evaluate resumes and identify opportunities for improvement.",
-    problem:
-      "Job seekers may not know which skills, keywords, or resume sections need improvement for a specific position.",
-    solution:
-      "The application analyzes resume content and compares it against target job requirements to generate structured feedback.",
-    technologies: [
-      "React",
-      "TypeScript",
-      "Node.js",
-      "Express",
-      "MongoDB",
-      "OpenAI API",
-    ],
-    features: [
-      "Resume match score",
-      "Missing skills detection",
-      "ATS compatibility analysis",
-      "Job description comparison",
-      "Keyword matching",
-      "Improvement suggestions",
-      "Cover letter generation",
-      "Interview question generation",
-    ],
-    categories: ["AI", "Document AI", "Career"],
-    githubUrl: "https://github.com/barusdrk/ai-resume-analyzer",
-    liveUrl: "https://ai-resume-analyzer-nine-gray.vercel.app",
-    architecture: [
-      "React Client",
-      "Express API",
-      "Resume Analysis",
-      "AI Service",
-      "MongoDB",
-    ],
-  },
-  {
-    id: "ai-document-qa",
-    title: "AI Document Q&A",
-    shortDescription:
-      "Upload documents and ask AI questions about their contents.",
-    description:
-      "A document intelligence application that combines document processing, embeddings, vector search, and AI-generated answers.",
-    problem:
-      "Searching through large documents manually to find specific information can be slow and inefficient.",
-    solution:
-      "Documents are processed and indexed for semantic retrieval so relevant context can be provided to an AI model when answering questions.",
-    technologies: [
-      "React",
-      "TypeScript",
-      "Node.js",
-      "Express",
-      "MongoDB",
-      "Embeddings",
-      "Vector Search",
-      "OpenAI API",
-    ],
-    features: [
-      "Document upload",
-      "PDF, DOCX, and TXT support",
-      "Text extraction",
-      "Document chunking",
-      "Embeddings",
-      "Vector search",
-      "Semantic retrieval",
-      "AI-generated answers",
-    ],
-    categories: ["AI", "Document AI", "RAG"],
-    githubUrl: "https://github.com/barusdrk/ai-document-qa",
-    architecture: [
-      "Document Upload",
-      "Text Extraction",
-      "Chunking",
-      "Embeddings",
-      "Vector Search",
-      "AI Answer",
+      "MongoDB Persistence",
     ],
   },
 ];
